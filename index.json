@@ -1,1 +1,1 @@
-{"app":"study20-index","packs":[{"file":"packs/jp2.json","unitId":"jp2","version":1},{"file":"packs/wd2.json","unitId":"wd2","version":1}],"version":1}
+{"app": "study20-index", "version": 1, "packs": [{"unitId": "jp1", "version": 1, "file": "packs/jp1.json"}, {"unitId": "jp2", "version": 2, "file": "packs/jp2.json"}, {"unitId": "wd1", "version": 1, "file": "packs/wd1.json"}, {"unitId": "wd2", "version": 2, "file": "packs/wd2.json"}]}
